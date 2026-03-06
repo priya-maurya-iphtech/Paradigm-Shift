@@ -1,21 +1,25 @@
-🌿 Paradigm Shift – Responsive Landing Page
+## 🌿 Paradigm Shift – Responsive Landing Page
 
 A modern, responsive landing page built using HTML5 and CSS3.
 This project recreates a clean split-layout design with a fixed left panel and scrollable content on the right. 
 
+---
 
-📸 Preview
+## 📸 Preview
 
 The layout features:
 
-A fixed turquoise left sidebar
-Scrollable content section on the right
-Responsive image gallery
-Call-to-action buttons
-Contact form section
-Clean typography and modern spacing
+- A fixed turquoise left sidebar
+- Scrollable content section on the right
+- Responsive image gallery
+- Call-to-action buttons
+- Contact form section
+- Clean typography and modern spacing
 
-📁 Project Structure
+---
+
+## 📁 Project Structure
+
 project-root/
 │
 ├── index.html
@@ -40,73 +44,83 @@ project-root/
             ├── third-second-third.jpg
             ├── third-third-third.jpg
 
-🚀 Features
+---
 
-✅ Split-screen layout (Sidebar + Content)
-✅ Fully responsive design
-✅ Image gallery grid layout
-✅ SVG icons
-✅ Styled contact form
-✅ Clean typography
-✅ Minimal and modern UI
+## 🚀 Features
 
-🛠 Technologies Used
+- Split-screen layout (Sidebar + Content)
+- Fully responsive design
+- Image gallery grid layout
+- SVG icons
+- Styled contact form
+- Clean typography
+- Minimal and modern UI
 
-HTML5
-CSS3
-Flexbox
-CSS Grid
-Media Queries
+---
 
-📱 Responsive Design
+## 🛠 Technologies Used
 
-The layout adapts to:
+- HTML5
+- CSS3
+- Flexbox
+- CSS Grid
+- Media Queries
 
-Desktop screens
-Tablets
-Mobile devices
+---
 
-On smaller screens:
+## 📱 Responsive Design
 
-The sidebar stacks on top
-Content becomes full-width
-Gallery adjusts into fewer columns
+* The layout adapts to:
 
-▶️ How to Run the Project
+- Desktop screens
+- Tablets
+- Mobile devices
 
-Clone the repository
+* On smaller screens:
 
-git clone https://github.com/your-username/paradigm-shift.git
+- The sidebar stacks on top
+- Content becomes full-width
+- Gallery adjusts into fewer columns
 
-Open the folder
+---
 
-cd paradigm-shift
+## ▶️ How to Run the Project
 
-Open index.html in your browser
+1. Clone the repository
 
-OR
+2. git clone https://github.com/your-username/paradigm-shift.git
+
+3. Open the folder
+
+4. cd paradigm-shift
+
+5. Open index.html in your browser
+
+**OR**
 
 Use VS Code Live Server.
 
-🎯 Sections Included
+--- 
+## 🎯 Sections Included
 
-Hero Section
-Feature Highlights
-Image Gallery
-Call To Action
-Contact Form
-Footer
-
-📌 Learning Purpose
+- Hero Section
+- Feature Highlights
+- Image Gallery
+- Call To Action
+- Contact Form
+- Footer
+---
+## 📌 Learning Purpose
 
 This project was built to practice:
-Layout structuring
-Responsive design
-Image grids
-Sidebar positioning
-Clean CSS architecture
 
-👩‍💻 Author
+- Layout structuring
+- Responsive design
+- Image grids
+- Sidebar positioning
+- Clean CSS architecture
+---
+## 👩‍💻 Author
 Priya Maurya
-
+---
 ![Project Review](images/paradigm_shift.gif)

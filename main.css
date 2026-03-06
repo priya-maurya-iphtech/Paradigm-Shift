@@ -102,7 +102,7 @@ h3 { font-size: 0.875rem; }
 	color: #2ee4bb !important;
 } */
 
-.large { font-size: 0.7rem; height: 3.2625rem; line-height: 3.2625rem; padding: 0 3.25rem; }
+.large { font-size: 0.8rem; height: 3.2625rem; line-height: 3.2625rem; padding: 0 3.25rem; }
 
 .primary {
 	background: #49fcd4;
@@ -226,7 +226,6 @@ ul.items > li:last-child { margin-bottom: 0; }
 /* Actions */
 ul.actions {
 	display: flex;
-	/* cursor: default; */
 	list-style: none;
 	margin-left: -1rem;
 	padding-left: 0;
@@ -257,16 +256,13 @@ a.arrow {
 	border-bottom: 0;
 	display: inline-block;
 	height: 4rem;
-	/* position: relative; */
 	width: 6rem;
 }
-/* a.arrow .label { display: none; } */
 a.arrow:before {
 	background: url("images/gallery/down-arrow.svg") center/contain no-repeat;
 	content: '';
 	display: inline-block;
 	height: 100%;
-	/* position: relative; */
 	width: 3rem;
 }
 
@@ -361,9 +357,9 @@ ul.feature-icons li:nth-child(1), ul.feature-icons li:nth-child(2) { margin-top:
 #wrapper:before {
 	background-attachment: fixed;
 	background-color: #49fcd4;
-	/* background-image: url("images/gallery/pattern.svg"); */
+	background-image: url("images/gallery/pattern.svg");
 	background-position: -50% 10%;
-	/* background-repeat: repeat-y; */
+	background-repeat: repeat-y;
 	background-size: 75% auto;
 	content: '';
 	display: block;
